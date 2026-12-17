@@ -1,0 +1,3 @@
+interface:
+  display_name: "一镜到底调度与白模"
+  short_description: "规划一镜到底，生成可读调度图、白模与提示词"
